@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.13+-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/streamlit-1.29+-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/streamlit-1.54+-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/langgraph-0.3+-10B981?style=flat-square" />
   <img src="https://img.shields.io/badge/openai-gpt--4.1-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/license-Proprietary-ef4444?style=flat-square" />
@@ -283,7 +283,7 @@ config.image.model = "gemini-2.5-flash-image"
 | LLM Framework | LangChain |
 | Language Models | OpenAI gpt-4.1-mini / gpt-4o |
 | Image Generation | Google Gemini 2.5 Flash |
-| Web Research | Tavily API |
+| Web Research | Tavily API |r
 | UI | Streamlit |
 | Validation | Pydantic |
 
@@ -321,4 +321,5 @@ Proprietary software developed and owned by **JillaniSofTech**. All rights reser
   <a href="https://linkedin.com/company/jillanisoftech">
     <img src="https://img.shields.io/badge/LinkedIn-JillaniSofTech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+
 </p>
