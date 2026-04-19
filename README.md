@@ -6,7 +6,6 @@
 
 <p align="center">
   <strong>AI-Powered Blog Generation Platform</strong><br/>
-  <em>Built by <a href="https://jillanisoftech.com">JillaniSofTech</a></em>
 </p>
 
 <p align="center">
@@ -301,25 +300,12 @@ config.image.model = "gemini-2.5-flash-image"
 
 ## License
 
-Proprietary software developed and owned by **JillaniSofTech**. All rights reserved. Unauthorized copying, modification, distribution, or use is strictly prohibited without explicit written permission.
+Proprietary software developed and owned by **Omar Francisco**. All rights reserved. Unauthorized copying, modification, distribution, or use is strictly prohibited without explicit written permission.
 
 ---
 
-## Support
-
-**Docs** — This README + in-app tooltips + execution logs
-
-**Contact** — [JillaniSofTech on LinkedIn](https://linkedin.com/company/jillanisoftech)
-
-**Services** — Custom AI solutions, LangGraph/LangChain consulting, RAG systems, enterprise integrations, cloud infrastructure (AWS/Azure/GCP)
-
----
 
 <p align="center">
   <strong>Contivex</strong> — Transform Ideas into Professional Blogs<br/>
-  <em>Built by <a href="https://jillanisoftech.com">JillaniSofTech</a></em><br/><br/>
-  <a href="https://linkedin.com/company/jillanisoftech">
-    <img src="https://img.shields.io/badge/LinkedIn-JillaniSofTech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
+  <em>Built by <a href="https://www.linkedin.com/in/omar-francisco-arellano-ganem/">Omar Francisco</a></em><br/><br/>
 </p>
